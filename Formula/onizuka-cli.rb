@@ -1,25 +1,25 @@
 class OnizukaCli < Formula
   desc "CLI tool for Biolevate operations"
   homepage "https://github.com/Biolevate/biolevops-onizuka"
-  version "1.0.69"
+  version "1.0.70"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Biolevate/homebrew-tap/releases/download/cli-v1.0.69/ozk-darwin-arm64.tar.gz"
-      sha256 "8ae7ddd1290210a1ae1e371c8834830a7bad9285bc89f79a0ab605b75d99fd23"
+      url "https://github.com/Biolevate/homebrew-tap/releases/download/cli-v1.0.70/ozk-darwin-arm64.tar.gz"
+      sha256 "646e7753b458b4ae1af4449b09e6c3e0035f4440f355efd240d7b9816057fda6"
     else
-      url "https://github.com/Biolevate/homebrew-tap/releases/download/cli-v1.0.69/ozk-darwin-amd64.tar.gz"
-      sha256 "3f33d648de0821713498166f05af6bf52d3bbe0aedac4e9bcd267f130b5b8c14"
+      url "https://github.com/Biolevate/homebrew-tap/releases/download/cli-v1.0.70/ozk-darwin-amd64.tar.gz"
+      sha256 "f1d5eb97987c65e0a2e817ddfcda30646ebf066550aa0d7fa262a16cdb67f72c"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/Biolevate/homebrew-tap/releases/download/cli-v1.0.69/ozk-linux-arm64.tar.gz"
-      sha256 "ac743fcd61b9ef32a820434a0d6c452f1927364962338bd6f233c3f7a71de538"
+      url "https://github.com/Biolevate/homebrew-tap/releases/download/cli-v1.0.70/ozk-linux-arm64.tar.gz"
+      sha256 "ef07dc674f1a5f8f4840816517e62df68821a40c41174f8884259cb3daf10947"
     else
-      url "https://github.com/Biolevate/homebrew-tap/releases/download/cli-v1.0.69/ozk-linux-amd64.tar.gz"
-      sha256 "ef4866f2862ab35e54c69d65437f7ea3f05e7f1ef3c33f951d84abb072b3f36c"
+      url "https://github.com/Biolevate/homebrew-tap/releases/download/cli-v1.0.70/ozk-linux-amd64.tar.gz"
+      sha256 "24c7a1155b437b904117b2075f26da711a89611e2d845f1fd7610393e8ec127f"
     end
   end
 
